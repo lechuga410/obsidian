@@ -8,6 +8,7 @@ AREAS DE CONOCIMIENTO
 - Ingles 
 - Aviación comercial
 - Finanzas
+  - [[Trading|Trading]]
 
 > [!otras herramientas
 > ] entre mas profunda sean las lineas entre mas conexiones tenga y mas alejada del centro de mi cerebro sea una neurona mas profundo sera mi conocimiento en ese sector

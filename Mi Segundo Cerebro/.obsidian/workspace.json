@@ -1,0 +1,378 @@
+{
+  "main": {
+    "id": "c56787b00c8a78db",
+    "type": "split",
+    "children": [
+      {
+        "id": "9b56657c924d00b4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "30fa258c7ce48eed",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Vista gráfica"
+            }
+          },
+          {
+            "id": "bb99ad5af2410ee5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "cerebro/Trading/mala lectura del flujo institucional/Estructura y Fases.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Estructura y Fases"
+            }
+          },
+          {
+            "id": "4645a12705ee8ee8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "cerebro/Trading/mala lectura del flujo institucional/Psicología y Errores.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Psicología y Errores"
+            }
+          },
+          {
+            "id": "08804846670ab5d5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "cerebro/Trading/mala lectura del flujo institucional/Gestión de Operaciones.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Gestión de Operaciones"
+            }
+          },
+          {
+            "id": "04771782a20e2516",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "cerebro/Trading/origen de movimientos grandes/bajistas/Caída lenta.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Caída lenta"
+            }
+          },
+          {
+            "id": "2784b6a4ab626be2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "cerebro/Trading/origen de movimientos grandes/bajistas/Caída con estructura.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Caída con estructura"
+            }
+          },
+          {
+            "id": "62db93642c0a97f4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "cerebro/Trading/origen de movimientos grandes/bajistas/Sin nombre - caída 16k tics.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Sin nombre - caída 16k tics"
+            }
+          },
+          {
+            "id": "4680c804c13b7676",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "cerebro/Trading/origen de movimientos grandes/bajistas/Caída con distribución progresiva.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Caída con distribución progresiva"
+            }
+          },
+          {
+            "id": "c68204f3c567affd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "cerebro/Trading/origen de movimientos grandes/bajistas/29 enero 2026 - 162k tics.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "29 enero 2026 - 162k tics"
+            }
+          },
+          {
+            "id": "f1bd7ababa823b6d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "cerebro/Trading/origen de movimientos grandes/bajistas/Caída rápida sin estructura previa.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Caída rápida sin estructura previa"
+            }
+          },
+          {
+            "id": "a6c2c7c0566257ab",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "16/10/2025 - 48k tics.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2025 - 48k tics"
+            }
+          },
+          {
+            "id": "8ba1d506828b5965",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "cerebro/Trading/origen de movimientos grandes/bajistas/16 octubre 2025 - 48k tics.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "16 octubre 2025 - 48k tics"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "3bed358cdacb147a",
+    "type": "split",
+    "children": [
+      {
+        "id": "7668a5177f9b08fe",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2a2e6795098c0b8c",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "byCreatedTimeReverse",
+                "autoReveal": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "5fe9fb364e10b357",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "fe3cb8afb9a71462",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "5a20fb1720fbb5fe",
+    "type": "split",
+    "children": [
+      {
+        "id": "03ed5446d8bd2f69",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "80f890d2c476a1b7",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes"
+            }
+          },
+          {
+            "id": "376fd725208d1064",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes"
+            }
+          },
+          {
+            "id": "5888c7595bd659ba",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "6088aefc44693ee5",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "7219ab8efcedec73",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false
+    }
+  },
+  "active": "30fa258c7ce48eed",
+  "lastOpenFiles": [
+    "cerebro/Trading/mala lectura del flujo institucional/Estructura y Fases.md",
+    "cerebro/Trading/mala lectura del flujo institucional/Psicología y Errores.md",
+    "cerebro/Trading/mala lectura del flujo institucional/Gestión de Operaciones.md",
+    "cerebro/Trading/origen de movimientos grandes/bajistas/Caída lenta.md",
+    "cerebro/Trading/origen de movimientos grandes/bajistas/Caída con estructura.md",
+    "cerebro/Trading/origen de movimientos grandes/bajistas/Sin nombre - caída 16k tics.md",
+    "cerebro/Trading/origen de movimientos grandes/bajistas/Caída con distribución progresiva.md",
+    "cerebro/Trading/origen de movimientos grandes/bajistas/29 enero 2026 - 162k tics.md",
+    "cerebro/Trading/origen de movimientos grandes/bajistas/Caída rápida sin estructura previa.md",
+    "16/10/2025 - 48k tics.md",
+    "cerebro/Trading/origen de movimientos grandes/bajistas/16 octubre 2025 - 48k tics.md",
+    "cerebro/Trading/ultimo respiro/ultimo respiro.md",
+    "cerebro/Trading/origen de movimientos grandes/alcistas/alcistas.md",
+    "cerebro/Trading/origen de movimientos grandes/alcistas/Otra subida mas - 110k tics.md",
+    "cerebro/Trading/origen de movimientos grandes/alcistas/Doble soporte roto y subida variación.md",
+    "cerebro/Trading/origen de movimientos grandes/alcistas/Líneas de tendencia.md",
+    "cerebro/Trading/origen de movimientos grandes/alcistas/Caída violenta genera impulso alcista inmediato.md",
+    "cerebro/Trading/origen de movimientos grandes/alcistas/No tan común - 170k tics.md",
+    "cerebro/Trading/mala lectura del flujo institucional/Flujo Institucional.md",
+    "cerebro/Trading/mala lectura del flujo institucional/Patrones de Manipulación.md",
+    "cerebro/Trading/mala lectura del flujo institucional/Soportes y Resistencias.md",
+    "cerebro/Trading/ultimo respiro/Operar Riesgo y Psicología Último Respiro.md",
+    "cerebro/Trading/ultimo respiro/Lecciones Clave y Reglas Último Respiro.md",
+    "cerebro/Trading/ultimo respiro/Mecánica y Señales Último Respiro.md",
+    "cerebro/Trading/ultimo respiro/Ejemplos Documentados Último Respiro.md",
+    "cerebro/Trading/origen de movimientos grandes/bajistas/bajistas.md",
+    "16/10",
+    "16",
+    "cerebro/Trading/Liquidaciones institucionales",
+    "cerebro/Trading/Liquidez",
+    "cerebro/Trading/origen de movimientos grandes/bajistas",
+    "cerebro/Trading/origen de movimientos grandes/alcistas",
+    "cerebro/Trading/origen de movimientos grandes",
+    "cerebro/Trading/ultimo respiro",
+    "Sin nombre/desktop.ini",
+    "cerebro/Trading/mala lectura del flujo institucional",
+    "Sin título.canvas"
+  ]
+}
