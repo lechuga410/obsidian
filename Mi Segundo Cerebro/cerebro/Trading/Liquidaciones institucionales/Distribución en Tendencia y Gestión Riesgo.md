@@ -1,6 +1,5 @@
 
-
-[[Liquidaciones institucionales]]
+[[Tipos y Detección Liquidaciones]]
 #trading
 
 # Distribución en Tendencia y Gestión de Riesgo Manos Fuertes

@@ -35,5 +35,5 @@ hermes sessions import --from codex ~/.codex/sessions/2026/08/15/rollout-....jso
 hermes --resume @claude  
 hermes --resume @codex
 
-
+#IA
 [[memoria persistente]]

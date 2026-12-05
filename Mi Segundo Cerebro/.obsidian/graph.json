@@ -27,6 +27,34 @@
         "a": 1,
         "rgb": 16711867
       }
+    },
+    {
+      "query": "#IA",
+      "color": {
+        "a": 1,
+        "rgb": 15400960
+      }
+    },
+    {
+      "query": "economia",
+      "color": {
+        "a": 1,
+        "rgb": 2031360
+      }
+    },
+    {
+      "query": "english",
+      "color": {
+        "a": 1,
+        "rgb": 10083839
+      }
+    },
+    {
+      "query": "Aviacion",
+      "color": {
+        "a": 1,
+        "rgb": 52479
+      }
     }
   ],
   "collapse-display": true,
@@ -34,11 +62,11 @@
   "textFadeMultiplier": 0,
   "nodeSizeMultiplier": 1,
   "lineSizeMultiplier": 1,
-  "collapse-forces": false,
+  "collapse-forces": true,
   "centerStrength": 0.518713248970312,
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 111,
-  "scale": 0.8854989543150297,
-  "close": true
+  "scale": 0.6316046762907409,
+  "close": false
 }

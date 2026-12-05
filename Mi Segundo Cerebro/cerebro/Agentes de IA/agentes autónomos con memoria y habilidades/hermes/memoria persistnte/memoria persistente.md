@@ -12,5 +12,5 @@ ya que las sesiones se almacenan en SQlite
 - El agente puede encontrar cosas que habló semanas atrás, incluso si no están en su memoria activa
 el agente puede desplazarse hacia atrás o hacia adelante en cualquier sesión que encuentre 
 
-
+#IA
 [[hermes]]

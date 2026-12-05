@@ -18,31 +18,17 @@
             }
           },
           {
-            "id": "9c268c6fdd3f68dc",
+            "id": "7a3cde7f560604a0",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "sesiones.md",
+                "file": "cerebro/Trading/Estudio de errores que se repiten/Estudio de errores que se repiten.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "sesiones"
-            }
-          },
-          {
-            "id": "928ee15add3102fe",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "cerebro/Agentes de IA/agentes autónomos con memoria y habilidades/hermes/memoria persistnte/memoria persistente.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "memoria persistente"
+              "title": "Estudio de errores que se repiten"
             }
           }
         ]
@@ -211,42 +197,42 @@
   },
   "active": "3906ff3abb4bf325",
   "lastOpenFiles": [
-    "sesiones.md",
-    "cerebro/Agentes de IA/agentes autónomos con memoria y habilidades/hermes/memoria persistnte/memoria persistente.md",
-    "Sin nombre/desktop.ini",
-    "cerebro/Agentes de IA/agentes autónomos con memoria y habilidades/hermes/memoria persistnte",
-    "cerebro/Agentes de IA/agentes autónomos con memoria y habilidades/hermes/pymuPDF.md",
-    "cerebro/Agentes de IA/agentes autónomos con memoria y habilidades/hermes/TESSERACT.md",
-    "cerebro/Ingenieria de software/Ciberseguridad/Criptografia aplicada (PKI y certificados)/cifrado simetrico/Cifrado simetrico.md",
-    "cerebro/Que es obsidian/que es obsidian/Que es obsidian.md",
-    "cerebro/Ingenieria de software/Ciberseguridad/Criptografia aplicada (PKI y certificados)/cifrado simetrico/AES Advanced Encryption Stardard.md",
-    "cerebro/Ingenieria de software/Ciberseguridad/Criptografia aplicada (PKI y certificados)/cifrado asimetrico/Cifrado asimetrico.md",
-    "cerebro/Ingenieria de software/Ciberseguridad/Criptografia aplicada (PKI y certificados)/cifrado asimetrico",
-    "cerebro/Ingenieria de software/Ciberseguridad/Criptografia aplicada (PKI y certificados)/cifrado simetrico",
-    "cerebro/Ingenieria de software/Ciberseguridad/Criptografia aplicada (PKI y certificados)/Criptografía aplicada (PKI y Certificados).md",
-    "cerebro/Ingenieria de software/Ciberseguridad/Criptografia aplicada (PKI y certificados)",
-    "cerebro/Ingenieria de software/Ciberseguridad/seguridad de la informacion y proteccion de datos",
-    "cerebro/Ingenieria de software/Ciberseguridad/seguridad de la informacion y proteccion de datos/Seguridad de la información y protección de Datos.md",
-    "cerebro/Ingenieria de software/Ciberseguridad/seguridad de la informacion y proteccion de datos/Datos en reposo.md",
-    "cerebro/Ingenieria de software/Ciberseguridad/seguridad de la informacion y proteccion de datos/datos en uso.md",
-    "cerebro/Ingenieria de software/Ciberseguridad/seguridad de la informacion y proteccion de datos/datos en trasnsito.md",
-    "cerebro/Ingenieria de software/Ciberseguridad/Ciberseguridad.md",
-    "cerebro/Obsidian/que es obsidian/Que es obsidian.md",
-    "cerebro/Ingenieria de software/metodologia y arquitecturas/fraseologias",
-    "cerebro/Ingenieria de software/metodologia y arquitecturas/fraseologias/Fraseología 1.md",
-    "cerebro/Ingenieria de software/metodologia y arquitecturas/como se desarrolla un buen PoC.md",
-    "cerebro/Ingenieria de software/Ciberseguridad/MDM/nanoMDM VS FLEET.md",
-    "cerebro/Agentes de IA/agentes autónomos con memoria y habilidades/hermes/SKILLS.md",
-    "cerebro/Agentes de IA/agentes autónomos con memoria y habilidades/hermes/modelos IA.md",
-    "cerebro/Ingenieria de software/metodologia y arquitecturas/Metodologías y arquitecturas.md",
-    "cerebro/Ingenieria de software/Ciberseguridad/SOC Security Operations Center",
-    "cerebro/Agentes de IA/agentes autónomos con memoria y habilidades/hermes",
-    "cerebro/Ingenieria de software/desarrollo web",
-    "cerebro/Ingenieria de software/Ciberseguridad/MDM/Fleet Device Management.md",
-    "cerebro/Agentes de IA/agentes autónomos con memoria y habilidades/hermes/OCR.md",
-    "cerebro/Agentes de IA/agentes autónomos con memoria y habilidades/hermes/hermes.md",
-    "cerebro/Agentes de IA/agentes autónomos con memoria y habilidades/hermes/tools.md",
-    "cerebro/Ingenieria de software/Ciberseguridad/MDM/NanoMDM.md",
+    "cerebro/Trading/Estudio de errores que se repiten/Estudio de errores que se repiten.md",
+    "cerebro/Trading/Estudio de errores que se repiten/Gestión Práctica Checklist Errores Repetidos.md",
+    "cerebro/Trading/Estudio de errores que se repiten/Mercado No Contra Ti Sincronización.md",
+    "cerebro/Trading/Estudio de errores que se repiten/Sesgos Psicológicos y Timing.md",
+    "cerebro/Trading/Estudio de errores que se repiten/Patrones Manipulación Soportes Resistencias.md",
+    "cerebro/Trading/Estudio de errores que se repiten/Mala Lectura Flujo Institucional Repetida.md",
+    "cerebro/Trading/Estudio de errores que se repiten/Fundamentos Errores Repetidos.md",
+    "cerebro/Trading/Estudio de errores que se repiten",
+    "cerebro/Trading/Ejecución/Ejecución.md",
+    "cerebro/Trading/Ejecución/Gestión Práctica Checklist Ejecución.md",
+    "cerebro/Trading/Ejecución/Mercado No Está En Tu Contra.md",
+    "cerebro/Trading/Ejecución/Psicología Ejecución y Trampas.md",
+    "cerebro/Trading/Ejecución/Microestructura 5min 1min.md",
+    "cerebro/Trading/Ejecución/Timing de Entrada y Paciencia.md",
+    "cerebro/Trading/Ejecución/Absorción Institucional y Tipos.md",
+    "cerebro/Trading/Ejecución/Trampa Rally 1 vs Rally 2 Real.md",
+    "cerebro/Trading/Ejecución/Fundamentos Ejecución.md",
+    "cerebro/Trading/Ejecución",
+    "cerebro/Trading/Patrón de errores a corregir/Patrón de errores a corregir.md",
+    "cerebro/Trading/Patrón de errores a corregir/E15 Oportunidad Registrada.md",
+    "cerebro/economia/Finanzas",
+    "cerebro/Trading/Patrón de errores a corregir/E14 No Ver Oportunidad.md",
+    "cerebro/Trading/Patrón de errores a corregir/E13 Oportunidad Perdida Madrugar.md",
+    "cerebro/Aviacion comercial/Boeing",
+    "cerebro/Aviacion comercial/Airbus",
+    "cerebro/Trading/Patrón de errores a corregir/E12 Cambiar Dirección Tras Pérdida.md",
+    "cerebro/Trading/Patrón de errores a corregir/E11 Sesgo vs Lectura Mercado.md",
+    "cerebro/economia/Macroeconomia",
+    "cerebro/economia/microeconomia",
+    "cerebro/Trading/Patrón de errores a corregir/E10 Enfoque Disciplina.md",
+    "cerebro/Trading/Patrón de errores a corregir/E09 Salida Prematura TP.md",
+    "cerebro/economia/Economía.md",
+    "cerebro/Trading/Patrón de errores a corregir/E08 Interrupciones Externas.md",
+    "cerebro/Trading/Patrón de errores a corregir",
+    "cerebro/Trading/Análisis de contextos difíciles",
+    "cerebro/ingles",
     "Sin título.canvas"
   ]
 }

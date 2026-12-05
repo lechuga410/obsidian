@@ -8,17 +8,4 @@ puedo crear notas y carpetas, las carpetas las usare para crear una rama y esa r
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 [[Cerebro]]

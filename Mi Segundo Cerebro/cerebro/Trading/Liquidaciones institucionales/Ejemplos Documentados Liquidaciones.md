@@ -1,4 +1,4 @@
-[[Liquidaciones institucionales]]
+[[Conceptos Fundamentales Liquidaciones]]
 #trading
 
 # Ejemplos Documentados: Liquidaciones Institucionales

@@ -20,7 +20,7 @@
 /hatch Generar una mascota nueva (abre el generador) 
 (usage: /hatch [description])
 
-/learn Aprender una skill reutilizable a partir de lo que describas (carpetas, URL, este chat, notas) 
+ /learn Aprender una skill reutilizable a partir de lo que describas (carpetas, URL, este chat, notas) 
 para convertir el conocimiento, documentación, o el flujo de trabajo en una skill reutilizable  (SKILL.MD) para que el agente aplique esas mismas instrucciones en futuras sesiones sin que se lo tengas que explicar desde 0, puedo pedirle que extraiga la habilidad a partir de lo que acaba de resolver en el chat
 (usage: /learn <what to learn from>)
 
@@ -45,5 +45,5 @@ name: nombre de la plantilla
 /browser Gestionar el navegador del agente [connect|disconnect|status] 
 para controlar  y revisar la conexión del navegador que usa Hermes agente para interactuar con paginas web
 (usage: /browser [connect|disconnect|status])
-
+#IA
 [[hermes]]
