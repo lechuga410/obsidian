@@ -6,5 +6,11 @@ muchas veces cuando ocurren problemas de que el agente olvida información impor
 
 el agente guarda información cuando aprende, una buena practica cuando al perfil llena la memoria es consolidar lo aprendido en algo mas general sin perder el rumbo por completo hacerlo manual no dejar que el lo haga solo o decirle
 
+## Búsqueda de sesiones
+el agente puede buscar en sus sesiones anteriores usando al herramienta session_search
+ya que las sesiones se almacenan en SQlite
+- El agente puede encontrar cosas que habló semanas atrás, incluso si no están en su memoria activa
+el agente puede desplazarse hacia atrás o hacia adelante en cualquier sesión que encuentre 
+
 
 [[hermes]]

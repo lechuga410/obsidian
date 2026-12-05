@@ -1,14 +1,14 @@
 {
   "main": {
-    "id": "c56787b00c8a78db",
+    "id": "ba2be3deaf64aa32",
     "type": "split",
     "children": [
       {
-        "id": "9b56657c924d00b4",
+        "id": "83e967a118102499",
         "type": "tabs",
         "children": [
           {
-            "id": "30fa258c7ce48eed",
+            "id": "3906ff3abb4bf325",
             "type": "leaf",
             "state": {
               "type": "graph",
@@ -18,157 +18,31 @@
             }
           },
           {
-            "id": "bb99ad5af2410ee5",
+            "id": "9c268c6fdd3f68dc",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "cerebro/Trading/mala lectura del flujo institucional/Estructura y Fases.md",
+                "file": "sesiones.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Estructura y Fases"
+              "title": "sesiones"
             }
           },
           {
-            "id": "4645a12705ee8ee8",
+            "id": "928ee15add3102fe",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "cerebro/Trading/mala lectura del flujo institucional/Psicología y Errores.md",
+                "file": "cerebro/Agentes de IA/agentes autónomos con memoria y habilidades/hermes/memoria persistnte/memoria persistente.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Psicología y Errores"
-            }
-          },
-          {
-            "id": "08804846670ab5d5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "cerebro/Trading/mala lectura del flujo institucional/Gestión de Operaciones.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Gestión de Operaciones"
-            }
-          },
-          {
-            "id": "04771782a20e2516",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "cerebro/Trading/origen de movimientos grandes/bajistas/Caída lenta.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Caída lenta"
-            }
-          },
-          {
-            "id": "2784b6a4ab626be2",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "cerebro/Trading/origen de movimientos grandes/bajistas/Caída con estructura.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Caída con estructura"
-            }
-          },
-          {
-            "id": "62db93642c0a97f4",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "cerebro/Trading/origen de movimientos grandes/bajistas/Sin nombre - caída 16k tics.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Sin nombre - caída 16k tics"
-            }
-          },
-          {
-            "id": "4680c804c13b7676",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "cerebro/Trading/origen de movimientos grandes/bajistas/Caída con distribución progresiva.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Caída con distribución progresiva"
-            }
-          },
-          {
-            "id": "c68204f3c567affd",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "cerebro/Trading/origen de movimientos grandes/bajistas/29 enero 2026 - 162k tics.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "29 enero 2026 - 162k tics"
-            }
-          },
-          {
-            "id": "f1bd7ababa823b6d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "cerebro/Trading/origen de movimientos grandes/bajistas/Caída rápida sin estructura previa.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Caída rápida sin estructura previa"
-            }
-          },
-          {
-            "id": "a6c2c7c0566257ab",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "16/10/2025 - 48k tics.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "2025 - 48k tics"
-            }
-          },
-          {
-            "id": "8ba1d506828b5965",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "cerebro/Trading/origen de movimientos grandes/bajistas/16 octubre 2025 - 48k tics.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "16 octubre 2025 - 48k tics"
+              "title": "memoria persistente"
             }
           }
         ]
@@ -177,21 +51,21 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "3bed358cdacb147a",
+    "id": "c7a4f61e65aeec18",
     "type": "split",
     "children": [
       {
-        "id": "7668a5177f9b08fe",
+        "id": "75565459e4970e74",
         "type": "tabs",
         "children": [
           {
-            "id": "2a2e6795098c0b8c",
+            "id": "591283fbcf505d46",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "byCreatedTimeReverse",
-                "autoReveal": true,
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
@@ -200,7 +74,7 @@
             }
           },
           {
-            "id": "5fe9fb364e10b357",
+            "id": "82afa80ea9c5393f",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -217,7 +91,7 @@
             }
           },
           {
-            "id": "fe3cb8afb9a71462",
+            "id": "7c05424fb1081511",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -236,15 +110,15 @@
     "width": 300
   },
   "right": {
-    "id": "5a20fb1720fbb5fe",
+    "id": "53c1c3328c1838c4",
     "type": "split",
     "children": [
       {
-        "id": "03ed5446d8bd2f69",
+        "id": "05d4abd71483a729",
         "type": "tabs",
         "children": [
           {
-            "id": "80f890d2c476a1b7",
+            "id": "e3fca0f0b2d89c7f",
             "type": "leaf",
             "state": {
               "type": "backlink",
@@ -255,14 +129,14 @@
                 "showSearch": false,
                 "searchQuery": "",
                 "backlinkCollapsed": false,
-                "unlinkedCollapsed": false
+                "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
               "title": "Enlaces entrantes"
             }
           },
           {
-            "id": "376fd725208d1064",
+            "id": "ed747a66fba36251",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
@@ -275,7 +149,7 @@
             }
           },
           {
-            "id": "5888c7595bd659ba",
+            "id": "dea4402cc7076711",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -290,7 +164,7 @@
             }
           },
           {
-            "id": "6088aefc44693ee5",
+            "id": "e71e2ae18107c70e",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -304,7 +178,7 @@
             }
           },
           {
-            "id": "7219ab8efcedec73",
+            "id": "d1c35ecd4aa54aff",
             "type": "leaf",
             "state": {
               "type": "outline",
@@ -335,44 +209,44 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "30fa258c7ce48eed",
+  "active": "3906ff3abb4bf325",
   "lastOpenFiles": [
-    "cerebro/Trading/mala lectura del flujo institucional/Estructura y Fases.md",
-    "cerebro/Trading/mala lectura del flujo institucional/Psicología y Errores.md",
-    "cerebro/Trading/mala lectura del flujo institucional/Gestión de Operaciones.md",
-    "cerebro/Trading/origen de movimientos grandes/bajistas/Caída lenta.md",
-    "cerebro/Trading/origen de movimientos grandes/bajistas/Caída con estructura.md",
-    "cerebro/Trading/origen de movimientos grandes/bajistas/Sin nombre - caída 16k tics.md",
-    "cerebro/Trading/origen de movimientos grandes/bajistas/Caída con distribución progresiva.md",
-    "cerebro/Trading/origen de movimientos grandes/bajistas/29 enero 2026 - 162k tics.md",
-    "cerebro/Trading/origen de movimientos grandes/bajistas/Caída rápida sin estructura previa.md",
-    "16/10/2025 - 48k tics.md",
-    "cerebro/Trading/origen de movimientos grandes/bajistas/16 octubre 2025 - 48k tics.md",
-    "cerebro/Trading/ultimo respiro/ultimo respiro.md",
-    "cerebro/Trading/origen de movimientos grandes/alcistas/alcistas.md",
-    "cerebro/Trading/origen de movimientos grandes/alcistas/Otra subida mas - 110k tics.md",
-    "cerebro/Trading/origen de movimientos grandes/alcistas/Doble soporte roto y subida variación.md",
-    "cerebro/Trading/origen de movimientos grandes/alcistas/Líneas de tendencia.md",
-    "cerebro/Trading/origen de movimientos grandes/alcistas/Caída violenta genera impulso alcista inmediato.md",
-    "cerebro/Trading/origen de movimientos grandes/alcistas/No tan común - 170k tics.md",
-    "cerebro/Trading/mala lectura del flujo institucional/Flujo Institucional.md",
-    "cerebro/Trading/mala lectura del flujo institucional/Patrones de Manipulación.md",
-    "cerebro/Trading/mala lectura del flujo institucional/Soportes y Resistencias.md",
-    "cerebro/Trading/ultimo respiro/Operar Riesgo y Psicología Último Respiro.md",
-    "cerebro/Trading/ultimo respiro/Lecciones Clave y Reglas Último Respiro.md",
-    "cerebro/Trading/ultimo respiro/Mecánica y Señales Último Respiro.md",
-    "cerebro/Trading/ultimo respiro/Ejemplos Documentados Último Respiro.md",
-    "cerebro/Trading/origen de movimientos grandes/bajistas/bajistas.md",
-    "16/10",
-    "16",
-    "cerebro/Trading/Liquidaciones institucionales",
-    "cerebro/Trading/Liquidez",
-    "cerebro/Trading/origen de movimientos grandes/bajistas",
-    "cerebro/Trading/origen de movimientos grandes/alcistas",
-    "cerebro/Trading/origen de movimientos grandes",
-    "cerebro/Trading/ultimo respiro",
+    "sesiones.md",
+    "cerebro/Agentes de IA/agentes autónomos con memoria y habilidades/hermes/memoria persistnte/memoria persistente.md",
     "Sin nombre/desktop.ini",
-    "cerebro/Trading/mala lectura del flujo institucional",
+    "cerebro/Agentes de IA/agentes autónomos con memoria y habilidades/hermes/memoria persistnte",
+    "cerebro/Agentes de IA/agentes autónomos con memoria y habilidades/hermes/pymuPDF.md",
+    "cerebro/Agentes de IA/agentes autónomos con memoria y habilidades/hermes/TESSERACT.md",
+    "cerebro/Ingenieria de software/Ciberseguridad/Criptografia aplicada (PKI y certificados)/cifrado simetrico/Cifrado simetrico.md",
+    "cerebro/Que es obsidian/que es obsidian/Que es obsidian.md",
+    "cerebro/Ingenieria de software/Ciberseguridad/Criptografia aplicada (PKI y certificados)/cifrado simetrico/AES Advanced Encryption Stardard.md",
+    "cerebro/Ingenieria de software/Ciberseguridad/Criptografia aplicada (PKI y certificados)/cifrado asimetrico/Cifrado asimetrico.md",
+    "cerebro/Ingenieria de software/Ciberseguridad/Criptografia aplicada (PKI y certificados)/cifrado asimetrico",
+    "cerebro/Ingenieria de software/Ciberseguridad/Criptografia aplicada (PKI y certificados)/cifrado simetrico",
+    "cerebro/Ingenieria de software/Ciberseguridad/Criptografia aplicada (PKI y certificados)/Criptografía aplicada (PKI y Certificados).md",
+    "cerebro/Ingenieria de software/Ciberseguridad/Criptografia aplicada (PKI y certificados)",
+    "cerebro/Ingenieria de software/Ciberseguridad/seguridad de la informacion y proteccion de datos",
+    "cerebro/Ingenieria de software/Ciberseguridad/seguridad de la informacion y proteccion de datos/Seguridad de la información y protección de Datos.md",
+    "cerebro/Ingenieria de software/Ciberseguridad/seguridad de la informacion y proteccion de datos/Datos en reposo.md",
+    "cerebro/Ingenieria de software/Ciberseguridad/seguridad de la informacion y proteccion de datos/datos en uso.md",
+    "cerebro/Ingenieria de software/Ciberseguridad/seguridad de la informacion y proteccion de datos/datos en trasnsito.md",
+    "cerebro/Ingenieria de software/Ciberseguridad/Ciberseguridad.md",
+    "cerebro/Obsidian/que es obsidian/Que es obsidian.md",
+    "cerebro/Ingenieria de software/metodologia y arquitecturas/fraseologias",
+    "cerebro/Ingenieria de software/metodologia y arquitecturas/fraseologias/Fraseología 1.md",
+    "cerebro/Ingenieria de software/metodologia y arquitecturas/como se desarrolla un buen PoC.md",
+    "cerebro/Ingenieria de software/Ciberseguridad/MDM/nanoMDM VS FLEET.md",
+    "cerebro/Agentes de IA/agentes autónomos con memoria y habilidades/hermes/SKILLS.md",
+    "cerebro/Agentes de IA/agentes autónomos con memoria y habilidades/hermes/modelos IA.md",
+    "cerebro/Ingenieria de software/metodologia y arquitecturas/Metodologías y arquitecturas.md",
+    "cerebro/Ingenieria de software/Ciberseguridad/SOC Security Operations Center",
+    "cerebro/Agentes de IA/agentes autónomos con memoria y habilidades/hermes",
+    "cerebro/Ingenieria de software/desarrollo web",
+    "cerebro/Ingenieria de software/Ciberseguridad/MDM/Fleet Device Management.md",
+    "cerebro/Agentes de IA/agentes autónomos con memoria y habilidades/hermes/OCR.md",
+    "cerebro/Agentes de IA/agentes autónomos con memoria y habilidades/hermes/hermes.md",
+    "cerebro/Agentes de IA/agentes autónomos con memoria y habilidades/hermes/tools.md",
+    "cerebro/Ingenieria de software/Ciberseguridad/MDM/NanoMDM.md",
     "Sin título.canvas"
   ]
 }

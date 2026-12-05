@@ -5,7 +5,7 @@
   "showAttachments": false,
   "hideUnresolved": false,
   "showOrphans": true,
-  "collapse-color-groups": true,
+  "collapse-color-groups": false,
   "colorGroups": [
     {
       "query": "este espacio contiene mis aprendizajes, investigaciones y proyectos, también pasiones y sueños",
@@ -20,6 +20,13 @@
         "a": 1,
         "rgb": 16755717
       }
+    },
+    {
+      "query": "#IDS",
+      "color": {
+        "a": 1,
+        "rgb": 16711867
+      }
     }
   ],
   "collapse-display": true,
@@ -32,6 +39,6 @@
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 111,
-  "scale": 0.8854989543150276,
-  "close": false
+  "scale": 0.8854989543150297,
+  "close": true
 }
